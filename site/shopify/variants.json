@@ -1,0 +1,13 @@
+{
+ "store": "ambre-by-elmehdi.myshopify.com",
+ "apiVersion": "2026-10",
+ "variants": {
+  "watermelon": "gid://shopify/ProductVariant/68606333747492",
+  "apple": "gid://shopify/ProductVariant/68606334239012",
+  "lemon": "gid://shopify/ProductVariant/68606335484196",
+  "lychee": "gid://shopify/ProductVariant/68606335516964",
+  "orange": "gid://shopify/ProductVariant/68606357864740",
+  "passion-fruit": "gid://shopify/ProductVariant/68606359208228",
+  "mixed": "gid://shopify/ProductVariant/68606361338148"
+ }
+}

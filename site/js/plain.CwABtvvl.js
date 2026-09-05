@@ -1,0 +1,1 @@
+import{n as e,u as t}from"./core.x6vz2-3S.js";var n=new IntersectionObserver(e=>e.forEach(e=>{e.isIntersecting&&(e.target.classList.add(`up`),n.unobserve(e.target))}),{threshold:.15});e(`.pop`).forEach(e=>n.observe(e)),document.querySelector(`.pile,.map`)||t();

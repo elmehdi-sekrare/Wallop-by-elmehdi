@@ -1,0 +1,14 @@
+{
+  "name": "wallop-by-elmehdi",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Wallop by El Mehdi: fizzy fruit drinks shop with a build-your-six-pack bag and Shopify checkout",
+  "author": "El Mehdi Sekrare",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "start": "node scripts/build.mjs && node scripts/serve.mjs 5340 dist",
+    "csv": "node scripts/shopify-csv.mjs",
+    "variants": "node scripts/shopify-variants.mjs"
+  }
+}
